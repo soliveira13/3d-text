@@ -26,7 +26,7 @@ const scene = new THREE.Scene();
 const textureLoader = new THREE.TextureLoader();
 const matcapTexture = textureLoader.load("/textures/matcaps/8.png");
 matcapTexture.colorSpace = THREE.SRGBColorSpace;
-const donutMatcapTexture = textureLoader.load("/textures/matcaps/2.png");
+const donutMatcapTexture = textureLoader.load("/textures/matcaps/5.png");
 donutMatcapTexture.colorSpace = THREE.SRGBColorSpace;
 
 /**
